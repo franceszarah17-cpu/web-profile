@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "name": "Francess",
+    "title": "Creating lively, playful, and fully dynamic web experiences",
+    "image": "francess.jpg",
+    "social": [
+      {"name": "GitHub", "url": "#"},
+      {"name": "Dribbble", "url": "#"},
+      {"name": "LinkedIn", "url": "#"}
+    ]
+  },
+  "projects": [
+    {"title":"Playful Blog","desc":"Fun pastel-themed blog design.","img":"cozy.jpg"},
+    {"title":"Dynamic Portfolio","desc":"Creative layout with unique structure.","img":"softport.jpg"},
+    {"title":"Interactive UI Kit","desc":"Animated UI elements for lively interfaces.","img":"uikit.jpg"},
+    {"title":"Cozy Dashboard","desc":"Dashboard with soft pastel colors.","img":"dash.png"}
+  ],
+  "skills": [
+    {"name":"HTML","level":"95"},
+    {"name":"CSS","level":"90"},
+    {"name":"JavaScript","level":"85"},
+    {"name":"UI/UX","level":"80"},
+    {"name":"React","level":"75"},
+    {"name":"Figma","level":"70"}
+  ],
+  "hobbies":["Painting","Gaming","Photography","Sketching","Reading","Music","Traveling"],
+  "education": [
+    {"title":"Sunshine High School","desc":"Explored creative design and coding fundamentals."},
+    {"title":"Bright Future University","desc":"Advanced web development with experimental layouts."},
+    {"title":"Creative Coding Workshop","desc":"Learned interactive web animations and particle systems."}
+  ]
+}
